@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AmbesaSql.Storage.Disk.Tests/AmbesaSql.Storage.Disk.Tests.csproj" />
+  <Project Path="AmbesaSql.Storage.Disk/AmbesaSql.Storage.Disk.csproj" />
+</Solution>
